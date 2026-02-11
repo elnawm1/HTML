@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Page</title>
+</head>
+
+<body>
+    <h1>Welcome to My Webpage</h1>
+
+    <p>
+        This page is a simple example that shows basic HTML structure using easy words.
+    </p>
+
+    <a href="https://www.example.com" target="_blank">Visit Example Website</a>
+
+    <ul>
+        <li>Learning HTML</li>
+        <li>Practicing simple code</li>
+        <li>Building better pages</li>
+    </ul>
+
+    <!-- 
+        I added this image because many webpages include a small visual element.
+        It helps make the page feel more complete and more interesting.
+    -->
+    <img src="https://via.placeholder.com/150" alt="Simple placeholder image">
+
+</body>
+</html>

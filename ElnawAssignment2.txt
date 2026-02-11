@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML Assignment</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Semantic HTML Page</h1>
+        <p>This page is built using semantic HTML elements.</p>
+        <nav>
+        <p>Navigation Menu</p>
+    </nav>
+    </header>
+
+    
+
+    <main>
+
+        <section>
+            <h2>Sample Table</h2>
+            <p>This table is placed inside the section element.</p>
+
+            <table border="1">
+                <tr>
+                    <th>Category</th>
+                    <th>Value</th>
+                </tr>
+                <tr>
+                    <td>header</td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>nav</td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>main</td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>section</td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>aside</td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>footer</td>
+                    <td>100</td>
+                </tr>
+            </table>
+        </section>
+
+        <aside>
+            <h2>Simple Form</h2>
+            <p>This form is placed inside the aside element.</p>
+
+            <form>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+
+                <input type="submit" value="Submit">
+            </form>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>2026 CSC235 Semantic HTML Assignment</p>
+    </footer>
+
+</body>
+</html>

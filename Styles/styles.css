@@ -1,0 +1,16 @@
+/* Project Template CSS */
+body {
+    background: green;
+    padding: 2em;
+    font-size: 18px;
+    width: 100%;
+    color: #FDFDFD; 
+
+}
+.container{
+    display: flex; 
+    flex-direction: row;
+}
+.container> .item{
+    flex: 2;
+}
